@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/web-ui",
+    "generatedAt":  "2026-06-01T06:11:20.0895139Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  188973,
+    "maps":  [
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/origin/main",
+                     "commit":  "4a55d471fd662dbe2b3ba74fba2b88677fded683",
+                     "path":  ".repo-intel/branches/remote-origin/main__4a55d471fd66/repo-map-full.json",
+                     "bytes":  185578
+                 }
+             ]
+}
